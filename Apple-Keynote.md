@@ -42,7 +42,9 @@ collaboration /kə,læbə'reʃən/
 1.n. 合作, 协作
 2.通敌
 ```
-![image](https://user-images.githubusercontent.com/9129983/161375754-09fcbe22-ab62-43b4-a2fe-26d3363fe6a7.png)
+## Present your story. Your way.
+
+Keynote `sets the stage` for an `impressive presentation`. A simple, `intuitive interface` puts important tools front and center, so everyone on your team can easily add beautiful charts, edit photos, and incorporate `cinematic effects`. And `Rehearse Mode` lets you practice on the go, with the current or next slide, notes, and clock — all in one view.
 
 ```diff
 > stage /stedʒ/
@@ -83,3 +85,33 @@ And Rehearse Mode lets you practice on the go, with the current or next slide, n
 排练模式可让您随时随地练习当前或下一张幻灯片、笔记和时钟 — 全部集中在一个视图中
 ```
 
+## Start with a gorgeous layout.
+
+Choose from over 30 eye‑catching themes <u>that</u> instantly give your presentation a `professional look`. Or create your own slide designs, background images, and page‑by‑page customization/ˌkʌstəmɪ'zeʃən/.
+
+从 30 多个引人注目的主题中进行选择，这些主题可立即为您的演示文稿提供专业的外观。或者创建您自己的幻灯片设计、背景图像和逐页自定义
+
+## Create next-level animations
+
+Add drama to your presentation with more than 30 `cinematic transitions` and effects. **Make your words pop** by adding textures, color gradients, and even photos — **with just a tap**. And animate objects along a path using Apple Pencil or your finger on your iPhone or iPad.
+
+通过 30 多种电影过渡和效果为您的演示文稿添加戏剧性。只需轻点一下，即可添加纹理、颜色渐变甚至照片，让您的文字更加生动。在 iPhone 或 iPad 上使用 Apple Pencil 或手指沿路径对对象进行动画处理。
+
+```
+drama /'drɑmə/
+1.n. 戏剧, 剧本
+2.戏剧文学[艺术]
+3.戏剧性事件[场面]
+
+tv drama 电视剧
+modern drama 话剧
+drama club 戏剧学会
+dance drama n. 舞蹈剧
+drama queen 戏剧女皇；喜欢小题大做的人
+drama school n. 戏剧学校，戏剧专科学校
+song and dance drama 歌舞剧
+music drama 音乐戏剧
+
+animate objects along a path
+沿着路径移动物体
+```
